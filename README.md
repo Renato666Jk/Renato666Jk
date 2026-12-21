@@ -94,6 +94,11 @@ Site e **marketplace de autores** da livraria do escritor Sandro Gonçalves, vic
 **🌐 Site oficial: https://livrariavereler.com.br/**
 `Python` · `React` · `Tailwind`
 
+### ♟️ [Xeque-Mate Industrial Espacial](https://muse.ai/s/xeque-mate-industrial-espacial-x0xt79txkxiuxtyxl/oRnHW4_Mw7uLJwen-K8mBaIwoypW6xKiIKfB4Rm39mM)
+Jogo simples de xadrez jogável no navegador: 6 missões de xeque-mate em 1 lance numa jornada que mistura o **Barão de Mauá** e a industrialização do Brasil com **data center no espaço, inteligência artificial, mineração espacial e a colonização de Marte**.
+**▶️ Jogue agora: https://muse.ai/s/xeque-mate-industrial-espacial-x0xt79txkxiuxtyxl/oRnHW4_Mw7uLJwen-K8mBaIwoypW6xKiIKfB4Rm39mM**
+`JavaScript` · `Jogo no navegador`
+
 ### 🃏 Super Trunfo
 - [Super Trunfo — Países](https://github.com/Renato666Jk/Super-Trunfo---Pa-ses---Cadastro-das-Cartas) — cadastro de cartas e comparação, jogável no navegador: https://renato666jk.github.io/partenon-jogo/demos/super-trunfo-paises/
 - [Super Trunfo em C](https://github.com/Renato666Jk/super_trunfo.c) — lógica do jogo em linguagem C: https://renato666jk.github.io/partenon-jogo/demos/super-trunfo-c/
