@@ -4,6 +4,14 @@
 
 **Desenvolvedor Full-Stack, Engenheiro de IA Aplicada e Analista de Dados · Porto Alegre, RS**
 
+> ## ♟️ Antes de ler meu currículo, joga comigo!
+>
+> Preparei um **jogo de conhecimento e interação** aqui no meu perfil: **[Xeque-Mate Industrial Espacial](https://muse.ai/s/xeque-mate-industrial-espacial-x0xt79txkxiuxtyxl/oRnHW4_Mw7uLJwen-K8mBaIwoypW6xKiIKfB4Rm39mM)**.
+>
+> São **6 missões de xeque-mate em 1 lance** numa jornada que mistura o **Barão de Mauá** e a industrialização do Brasil com **data center no espaço, inteligência artificial, mineração espacial e a colonização de Marte**. Cada mate desbloqueia um fato da missão — em menos de 2 minutos tu conhece meu jeito de pensar: história, indústria, tecnologia e futuro.
+>
+> **▶️ [Clique aqui e teste o jogo agora](https://muse.ai/s/xeque-mate-industrial-espacial-x0xt79txkxiuxtyxl/oRnHW4_Mw7uLJwen-K8mBaIwoypW6xKiIKfB4Rm39mM)** — abre direto no navegador, no celular ou no computador, sem instalar nada.
+
 Desenvolvo **produtos digitais reais com inteligência artificial**, do desenho da arquitetura à entrega em produção — aplicativos móveis, sistemas web, agentes de IA e análise de dados. Meu trabalho é transformar problema de negócio em sistema funcionando, nas mãos de quem usa.
 
 Minha trajetória não é a de quem só estudou tecnologia: são **mais de dez anos de área comercial e liderança de equipes** em telecom e serviços financeiros, uma **startup fundada e incubada** (Tendyaaz, drones para o agro, Radar Agtech Brasil 2022), projetos apresentados nos maiores eventos de inovação do Sul — **South Summit, Gramado Summit, Tecnosinos, Tecnopuc e UFRGS** — e uma agência de software cofundada, a **Alpha Nova**. Eu entendo de venda, de cliente, de negócio **e** de código: é isso que faz o sistema sair do papel e virar resultado.
@@ -12,8 +20,6 @@ Hoje meu foco é **IA aplicada de verdade**: agentes que atendem e vendem, visã
 
 🌐 **Portfólio (demos ao vivo dos meus sistemas): https://renato666jk.github.io/partenon-jogo/portfolio/**
 🚀 **Hub de demos: https://renato666jk.github.io/partenon-jogo/demos/**
-
-> ♟️ **Jogue agora no meu perfil:** [Xeque-Mate Industrial Espacial](https://muse.ai/s/xeque-mate-industrial-espacial-x0xt79txkxiuxtyxl/oRnHW4_Mw7uLJwen-K8mBaIwoypW6xKiIKfB4Rm39mM) — 6 missões de xeque-mate em 1 lance, do Barão de Mauá à colonização de Marte.
 
 ---
 
