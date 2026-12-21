@@ -13,6 +13,8 @@ Hoje meu foco é **IA aplicada de verdade**: agentes que atendem e vendem, visã
 🌐 **Portfólio (demos ao vivo dos meus sistemas): https://renato666jk.github.io/partenon-jogo/portfolio/**
 🚀 **Hub de demos: https://renato666jk.github.io/partenon-jogo/demos/**
 
+> ♟️ **Jogue agora no meu perfil:** [Xeque-Mate Industrial Espacial](https://muse.ai/s/xeque-mate-industrial-espacial-x0xt79txkxiuxtyxl/oRnHW4_Mw7uLJwen-K8mBaIwoypW6xKiIKfB4Rm39mM) — 6 missões de xeque-mate em 1 lance, do Barão de Mauá à colonização de Marte.
+
 ---
 
 ## 🧭 Minha trajetória
